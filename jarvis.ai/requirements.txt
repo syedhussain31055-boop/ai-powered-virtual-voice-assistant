@@ -1,0 +1,12 @@
+tensorflow
+numpy
+scikit-learn
+pickle-mixin
+pyttsx3
+SpeechRecognition
+pyautogui
+psutil
+requests
+pyjokes
+screen-brightness-control
+wikipedia
